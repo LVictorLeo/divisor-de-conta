@@ -20,10 +20,3 @@ python divisor_de_conta.py
 ## O que pratiquei
 
 Variáveis, conversão de tipos (`float` e `int`), operadores, `input` e `print`, `if`/`else` e laços `while`.
-
-## Próxima versão
-
-- Não deixar dividir por zero pessoas
-- Mostrar os valores com duas casas decimais
-- Aceitar vírgula e letra maiúscula nas respostas
-- Deixar escolher a porcentagem da gorjeta
